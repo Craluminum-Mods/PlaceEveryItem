@@ -9,6 +9,7 @@ public class GroundStorables
     public Dictionary<string, DataGroundStorable> Halves { get; set; } = new();
     public Dictionary<string, DataWallHalves> WallHalves { get; set; } = new();
     public Dictionary<string, DataGroundStorable> Quadrants { get; set; } = new();
+    public Dictionary<string, DataGroundStorable> Messy12 { get; set; } = new();
 
     public Dictionary<string, GroundStoragePropertiesExtended> GetPropsFromAll()
     {
@@ -43,6 +44,14 @@ public class GroundStorables
             if (elem.Value.Enabled)
             {
                 dict.Add(elem.Key, elem.Value.GetProps(EnumGroundStorageLayout.Quadrants).Clone());
+            }
+        }
+
+        foreach (KeyValuePair<string, DataGroundStorable> elem in Messy12)
+        {
+            if (elem.Value.Enabled)
+            {
+                dict.Add(elem.Key, elem.Value.GetProps(EnumGroundStorageLayout.Messy12).Clone());
             }
         }
 

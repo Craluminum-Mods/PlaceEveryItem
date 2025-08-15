@@ -14,6 +14,9 @@ public class DataGroundStorable
     public bool CtrlKey { get; set; }
 
     [JsonProperty(Order = 3)]
+    public bool RandomizeCenterRotation { get; set; }
+
+    [JsonProperty(Order = 4)]
     [JsonConverter(typeof(JsonAttributesConverter))]
     public JsonObject PlaceEveryItemProperties;
 
@@ -24,6 +27,7 @@ public class DataGroundStorable
             PlaceEveryItemProperties = PlaceEveryItemProperties,
             Layout = forLayout,
             CtrlKey = CtrlKey,
+            RandomizeCenterRotation = RandomizeCenterRotation,
             SelectionBox = new(0, 0, 0, 1, 0.125f, 1),
             CollisionBox = new(0, 0, 0, 0, 0, 0)
         };

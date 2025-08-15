@@ -27,6 +27,7 @@ public class GroundStoragePropertiesExtended : GroundStorageProperties
             WallOffY = WallOffY,
             PlaceRemoveSound = PlaceRemoveSound?.Clone(),
             RandomizeSoundPitch = RandomizeSoundPitch,
+            RandomizeCenterRotation = RandomizeCenterRotation,
             StackingCapacity = StackingCapacity,
             StackingModel = StackingModel?.Clone(),
             StackingTextures = StackingTextures?.ToDictionary(x => x.Key, x => x.Value.Clone()),

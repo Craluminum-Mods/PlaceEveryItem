@@ -28,11 +28,13 @@ public class ConfigPlaceEveryItem : IModConfig
             Items.Halves.AddRange(previousConfig.Items.Halves);
             Items.WallHalves.AddRange(previousConfig.Items.WallHalves);
             Items.Quadrants.AddRange(previousConfig.Items.Quadrants);
+            Items.Messy12.AddRange(previousConfig.Items.Messy12);
 
             Blocks.SingleCenter.AddRange(previousConfig.Blocks.SingleCenter);
             Blocks.Halves.AddRange(previousConfig.Blocks.Halves);
             Blocks.WallHalves.AddRange(previousConfig.Blocks.WallHalves);
             Blocks.Quadrants.AddRange(previousConfig.Blocks.Quadrants);
+            Blocks.Messy12.AddRange(previousConfig.Blocks.Messy12);
         }
 
         if (api != null && AutoFill)
@@ -41,11 +43,13 @@ public class ConfigPlaceEveryItem : IModConfig
             Items.Halves.Clear();
             Items.WallHalves.Clear();
             Items.Quadrants.Clear();
+            Items.Messy12.Clear();
 
             Blocks.SingleCenter.Clear();
             Blocks.Halves.Clear();
             Blocks.WallHalves.Clear();
             Blocks.Quadrants.Clear();
+            Blocks.Messy12.Clear();
 
             FillDefault(api);
         }
