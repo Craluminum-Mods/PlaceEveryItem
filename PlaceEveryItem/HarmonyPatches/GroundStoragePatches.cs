@@ -35,20 +35,6 @@ public static class GroundStoragePatches
             => slot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handling);
     }
 
-    [HarmonyPatch(typeof(ItemPlantableSeed), nameof(ItemPlantableSeed.OnHeldInteractStart))]
-    public static class FixSeedGroundStoragePlacementPatch
-    {
-        public static bool Prefix(ItemSlot itemslot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handHandling)
-            => itemslot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handHandling);
-    }
-
-    [HarmonyPatch(typeof(ItemCattailRoot), nameof(ItemCattailRoot.OnHeldInteractStart))]
-    public static class FixReedRootsGroundStoragePlacementPatch
-    {
-        public static bool Prefix(ItemSlot itemslot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handHandling)
-            => itemslot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handHandling);
-    }
-
     [HarmonyPatch(typeof(ItemPoultice), nameof(ItemPoultice.OnHeldInteractStart))]
     public static class FixPoulticeGroundStoragePlacementPatch
     {
