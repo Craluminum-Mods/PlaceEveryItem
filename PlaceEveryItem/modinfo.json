@@ -3,9 +3,9 @@
     "side": "server",
     "modid": "pei",
     "name": "Place Every Item",
-    "version": "2.3.0",
+    "version": "3.0.0",
     "authors": ["Craluminum2413"],
     "dependencies": {
-        "game": "1.21.0-rc.3"
+        "game": "1.22.0"
     }
 }

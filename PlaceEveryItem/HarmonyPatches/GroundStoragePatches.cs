@@ -84,13 +84,6 @@ public static class GroundStoragePatches
             => itemslot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handHandling);
     }
 
-    [HarmonyPatch(typeof(ItemRustyGear), nameof(ItemRustyGear.OnHeldInteractStart))]
-    public static class FixRustyGearPlacement
-    {
-        public static bool Prefix(ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handling)
-            => slot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handling);
-    }
-
     [HarmonyPatch(typeof(ItemTemporalGear), nameof(ItemTemporalGear.OnHeldInteractStart))]
     public static class FixTemporalGearPlacement
     {
