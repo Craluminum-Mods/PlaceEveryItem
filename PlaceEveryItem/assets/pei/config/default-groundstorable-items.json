@@ -34,7 +34,6 @@
         }
     },
     "quadrants": {
-        "drygrass": { "Enabled": true, "CtrlKey": true, "PlaceEveryItemProperties": { "FixPlacement": true } },
         "oakbark": { "Enabled": true },
         "scrapweaponkit": { "Enabled": true, "CtrlKey": true, "PlaceEveryItemProperties": { "FixPlacement": true } },
         "workitem-*": { "Enabled": true },
@@ -44,7 +43,6 @@
         "nightvisiondevice": { "Enabled": true },
         "charcoal": { "Enabled": true, "CtrlKey": true, "PlaceEveryItemProperties": { "FixPlacement": true } },
         "coke": { "Enabled": true, "CtrlKey": true, "PlaceEveryItemProperties": { "FixPlacement": true } },
-        "flint": { "Enabled": true, "CtrlKey": true, "PlaceEveryItemProperties": { "FixPlacement": true } },
         "herbbundle-*": { "Enabled": true },
         "clothes-butterflypin-*": { "Enabled": true },
         "omokpiece-*": { "Enabled": true },

@@ -56,20 +56,6 @@ public static class GroundStoragePatches
             => itemslot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handling);
     }
 
-    [HarmonyPatch(typeof(ItemFlint), nameof(ItemFlint.OnHeldInteractStart))]
-    public static class FixFlintGroundStoragePlacementPatch
-    {
-        public static bool Prefix(ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handling)
-            => slot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handling);
-    }
-
-    [HarmonyPatch(typeof(ItemDryGrass), nameof(ItemDryGrass.OnHeldInteractStart))]
-    public static class FixDryGrassGroundStoragePlacementPatch
-    {
-        public static bool Prefix(ItemSlot itemslot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel, bool firstEvent, ref EnumHandHandling handHandling)
-            => itemslot.TryFixGroundStoragePlacement(byEntity, blockSel, entitySel, firstEvent, ref handHandling);
-    }
-
     [HarmonyPatch(typeof(ItemClosedBeenade), nameof(ItemClosedBeenade.OnHeldInteractStart))]
     public static class FixClosedBeenadeGroundStoragePlacementPatch
     {
